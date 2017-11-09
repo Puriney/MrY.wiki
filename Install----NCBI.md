@@ -1,6 +1,6 @@
 # Installation -- NCBI
 
-‼️ No `_` is allowed in the installation receipt.
+📝   No `_` is allowed in the installation receipt.
 
 ```yaml
 - species: 'staph_USA300'
