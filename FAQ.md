@@ -6,4 +6,4 @@ Yes. [`yum`](https://fedoraproject.org/wiki/Yum), the package manager in Fedora,
 
 **Why the package was renamed?**
 
-`MrY` used to be named: Management of reference at Yanailab (or for yourself). It was simply my **toy** package which accelerated my work at Yanai lab. 
+`MrY` used to be named: 'Management of reference at Yanailab (or for yourself)'. It was simply my **toy** package which accelerated my work at Yanai lab. 
